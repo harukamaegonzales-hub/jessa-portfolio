@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Portfolio | Jessa V. Guanlao</title>
+    <meta name="description" content="Portfolio website of Jessa V. Guanlao — projects, skills, and contact.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%2300bcd4'/%3E%3Ctext x='50' y='60' text-anchor='middle' font-size='54' font-family='Inter,Arial' fill='white'%3EY%3C/text%3E%3C/svg%3E">
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="#" class="brand" aria-label="Home">
+          <span class="brand-mark" aria-hidden="true">Y</span>
+          <span class="brand-text">Jessa V. Guanlao</span>
+        </a>
+        <nav class="site-nav" aria-label="Main">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">
+            <span class="sr-only">Menu</span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+          <ul id="nav-list" class="nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+             <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+                <span class="theme-icon" aria-hidden="true">🌙</span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="site-main">
+      <section class="hero" id="home" aria-label="Intro">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <p class="eyebrow">Hello, I'm</p>
+            <h1>Jessa V. Guanlao</h1>
+            <p class="subtitle">College student and aspiring developer. I enjoy building clean, user-friendly apps.</p>
+            <div class="cta-row">
+              <a class="button primary" href="#projects">View Projects</a>
+              <a class="button secondary" href="#contact">Contact Me</a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+             <img class="hero-photo" src="img/pfp.jfif" alt="Portrait of Jessa V. Guanlao smiling.">
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2>About</h2>
+          <p>
+            I'm a college student passionate about web development. I like working with HTML, CSS, and JavaScript
+            to build accessible, responsive interfaces. I'm currently learning modern frontend practices and exploring
+            UI/UX design.
+          </p>
+          <ul class="about-highlights">
+            <li>Strong fundamentals in semantic HTML and modern CSS</li>
+            <li>Comfortable with JavaScript and REST APIs</li>
+            <li>Interested in frontend performance and accessibility</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" class="section alt">
+        <div class="container">
+          <h2>Projects</h2>
+          <div class="grid projects-grid">
+            <article class="card project-card">
+              <div class="card-media" aria-hidden="true">
+                <div class="media-placeholder">La Granja</div>
+              </div>
+              <div class="card-body">
+                <h3>La Granja de Luisa Private Resort</h3>
+                <p>Designed and built a marketing site for a private resort with a hero video, services overview, and contact-friendly layout.</p>
+                <div class="tag-row">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">Responsive Design</span>
+                </div>
+                <div class="card-actions">
+                  <a class="button small" href="https://lagranjaresort.com/" target="_blank" rel="noreferrer noopener">Live</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="certificates" class="section">
+        <div class="container">
+          <h2>Certificates</h2>
+          <p class="visually-muted">Highlighted certifications and workshops that strengthened my skills.</p>
+          <div class="grid certificates-grid">
+            <article class="card certificate-card">
+              <button type="button" class="certificate-preview" data-image="1.jfif" data-label="Certificate 1 issued to Jessa V. Guanlao.">
+                <img src="img/1.jfif" alt="Certificate 1 issued to Jessa V. Guanlao.">
+              </button>
+              <div class="card-body">
+                <h3>Certificate 1</h3>
+              </div>
+            </article>
+            <article class="card certificate-card">
+              <button type="button" class="certificate-preview" data-image="2.jfif" data-label="Certificate 2 issued to Jessa V. Guanlao.">
+                <img src="img/2.jfif" alt="Certificate 2 issued to Jessa V. Guanlao.">
+              </button>
+              <div class="card-body">
+                <h3>Certificate 2</h3>
+              </div>
+            </article>
+            <article class="card certificate-card">
+              <button type="button" class="certificate-preview" data-image="3.jfif" data-label="Certificate 3 issued to Jessa V. Guanlao.">
+                <img src="img/3.jfif" alt="Certificate 3 issued to Jessa V. Guanlao.">
+              </button>
+              <div class="card-body">
+                <h3>Certificate 3</h3>
+              </div>
+            </article>
+            <article class="card certificate-card">
+              <button type="button" class="certificate-preview" data-image="4.jfif" data-label="Certificate 4 issued to Jessa V. Guanlao.">
+                <img src="img/4.jfif" alt="Certificate 4 issued to Jessa V. Guanlao.">
+              </button>
+              <div class="card-body">
+                <h3>Certificate 4</h3>
+              </div>
+            </article>
+            <article class="card certificate-card">
+              <button type="button" class="certificate-preview" data-image="5.jfif" data-label="Certificate 5 issued to Jessa V. Guanlao.">
+                <img src="img/5.jfif" alt="Certificate 5 issued to Jessa V. Guanlao.">
+              </button>
+              <div class="card-body">
+                <h3>Certificate 5</h3>
+              </div>
+            </article>
+            <article class="card certificate-card">
+              <button type="button" class="certificate-preview" data-image="6.jfif" data-label="Certificate 6 issued to Jessa V. Guanlao.">
+                <img src="img/6.jfif" alt="Certificate 6 issued to Jessa V. Guanlao.">
+              </button>
+              <div class="card-body">
+                <h3>Certificate 6</h3>
+              </div>
+            </article>
+            <article class="card certificate-card">
+              <button type="button" class="certificate-preview" data-image="7.jfif" data-label="Certificate 7 issued to Jessa V. Guanlao.">
+                <img src="img/7.jfif" alt="Certificate 7 issued to Jessa V. Guanlao.">
+              </button>
+              <div class="card-body">
+                <h3>Certificate 7</h3>
+              </div>
+            </article>
+            <article class="card certificate-card">
+              <button type="button" class="certificate-preview" data-image="8.jfif" data-label="Certificate 8 issued to Jessa V. Guanlao.">
+                <img src="img/8.jfif" alt="Certificate 8 issued to Jessa V. Guanlao.">
+              </button>
+              <div class="card-body">
+                <h3>Certificate 8</h3>
+              </div>
+            </article>
+            <article class="card certificate-card">
+              <button type="button" class="certificate-preview" data-image="9.jfif" data-label="Certificate 9 issued to Jessa V. Guanlao.">
+                <img src="img/9.jfif" alt="Certificate 9 issued to Jessa V. Guanlao.">
+              </button>
+              <div class="card-body">
+                <h3>Certificate 9</h3>
+              </div>
+            </article>
+            <article class="card certificate-card">
+              <button type="button" class="certificate-preview" data-image="10.jfif" data-label="Certificate 10 issued to Jessa V. Guanlao.">
+                <img src="img/10.jfif" alt="Certificate 10 issued to Jessa V. Guanlao.">
+              </button>
+              <div class="card-body">
+                <h3>Certificate 10</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2>Skills</h2>
+          <div class="grid skills-grid">
+            <div class="skill">
+              <h3>Frontend</h3>
+              <ul>
+                <li>Semantic HTML</li>
+                <li>Modern CSS, Flexbox, Grid</li>
+                <li>JavaScript (ES6+)</li>
+              </ul>
+            </div>
+            <div class="skill">
+              <h3>Tools</h3>
+              <ul>
+                <li>Git & GitHub</li>
+                <li>VS Code / Cursor</li>
+                <li>Chrome DevTools</li>
+              </ul>
+            </div>
+            <div class="skill">
+              <h3>Soft Skills</h3>
+              <ul>
+                <li>Communication</li>
+                <li>Team collaboration</li>
+                <li>Problem solving</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt">
+        <div class="container">
+          <h2>Contact</h2>
+          <p>I'm open to internships, freelance work, and collaboration. Reach me at:</p>
+          <div class="contact-row">
+            <a class="button primary" id="email-link" href="mailto:jessaverzosagunlao@gmail.com">jessaverzosagunlao@gmail.com</a>
+            <button class="button secondary" id="copy-email" data-email="jessaverzosagunlao@gmail.com">Copy Email</button>
+            <a class="button secondary" href="tel:09600965966">Call: 0960 096 5966</a>
+          </div>
+          <p class="contact-note">Based in San Jose, Santa Rita, Pampanga.</p>
+        </div>
+      </section>
+    </main>
+
+    <div id="certificate-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="modal-content">
+        <button type="button" class="modal-close" aria-label="Close certificate viewer">X</button>
+        <img src="" alt="">
+      </div>
+    </div>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Jessa V. Guanlao</p>
+        <a href="#" class="back-to-top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
+
+
